@@ -1,0 +1,14 @@
+-r requirements.txt
+# cloud models
+anthropic>=0.40
+openai>=1.50
+# memory: semantic search
+chromadb>=0.5.20
+sentence-transformers>=3.3
+# voice
+faster-whisper>=1.0.3
+sounddevice>=0.5
+numpy>=1.26
+scipy>=1.13
+edge-tts>=7.0
+keyring>=25
