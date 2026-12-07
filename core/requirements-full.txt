@@ -7,7 +7,7 @@ chromadb>=0.5.20
 sentence-transformers>=3.3
 # voice
 faster-whisper>=1.0.3
-sounddevice>=0.5
+sounddevice>=0.5.6
 numpy>=1.26
 scipy>=1.13
 edge-tts>=7.0
