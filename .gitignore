@@ -13,8 +13,6 @@ dist-electron/
 .env
 .ally/
 core/data/
-# editor / tool state
-.claude/
-.cursor/
+# editor state
 .vscode/
 .idea/
